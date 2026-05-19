@@ -1,76 +1,107 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="AppJogoDaVelha.MainPage">
+
+xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+
+x:Class="AppJogoDaVelha.MainPage">
+
+
 
     <ContentPage.Background>
-        <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
-            <GradientStop Color="#0f2027" Offset="0.0"/>
-            <GradientStop Color="#203a43" Offset="0.5"/>
-            <GradientStop Color="#2c5364" Offset="1.0"/>
+
+        <LinearGradientBrush StartPoint="0,1" EndPoint="1,0">
+
+            <GradientStop Color="Purple" Offset="0.3"/>
+
+            <GradientStop Color="Red" Offset="1.1"/>
+
         </LinearGradientBrush>
+
     </ContentPage.Background>
 
+
+
     <ContentPage.Resources>
+
         <Style TargetType="Button">
-            <Setter Property="BackgroundColor" Value="#1AFFFFFF" />
-            <Setter Property="CornerRadius" Value="15" />
-            <Setter Property="TextColor" Value="#00E5FF" />
-            <Setter Property="FontSize" Value="60" />
-            <Setter Property="FontAttributes" Value="Bold" />
-            <Setter Property="BorderColor" Value="#00E5FF" />
-            <Setter Property="BorderWidth" Value="2" />
-            <Setter Property="Shadow">
-                <Setter.Value>
-                    <Shadow Brush="#00E5FF" Offset="0,0" Radius="10" Opacity="0.5" />
-                </Setter.Value>
-            </Setter>
+
+            <Setter Property="BackgroundColor" Value="Transparent" />
+
+            <Setter Property="CornerRadius" Value="8" />
+
+            <Setter Property="TextColor" Value="White" />
+
+            <Setter Property="FontSize" Value="80" />
+
+            <Setter Property="BorderColor" Value="White" />
+
         </Style>
+
+
 
         <Style TargetType="Label">
+
             <Setter Property="HorizontalTextAlignment" Value="Center"/>
+
             <Setter Property="VerticalTextAlignment" Value="Center"/>
-            <Setter Property="FontSize" Value="32"/>
-            <Setter Property="TextColor" Value="White"/>
+
+            <Setter Property="FontSize" Value="28"/>
+
             <Setter Property="FontAttributes" Value="Bold"/>
-            <Setter Property="CharacterSpacing" Value="2"/>
+
         </Style>
 
+
+
         <Style x:Key="ResetButtonStyle" TargetType="Button">
-            <Setter Property="FontSize" Value="22"/>
-            <Setter Property="BackgroundColor" Value="#FF0055"/>
-            <Setter Property="TextColor" Value="White"/>
-            <Setter Property="BorderWidth" Value="0"/>
-            <Setter Property="CornerRadius" Value="25"/>
-            <Setter Property="Margin" Value="20, 10"/>
-            <Setter Property="Shadow">
-                <Setter.Value>
-                    <Shadow Brush="#FF0055" Offset="0,4" Radius="10" Opacity="0.6" />
-                </Setter.Value>
-            </Setter>
+
+            <Setter Property="FontSize" Value="20"/>
+
         </Style>
+
+
 
     </ContentPage.Resources>
 
-    <ContentPage.Content>
-        <Grid x:Name="jogo" RowDefinitions="1.5*, *, *, *, 1*, 1*" ColumnDefinitions="*, *, *" ColumnSpacing="10" RowSpacing="10" Margin="20">
 
-            <Label Grid.ColumnSpan="3" Grid.Row="0" Grid.Column="0" Text="JOGO DA VELHA"/>
+
+    <ContentPage.Content>
+
+        <Grid x:Name="jogo" RowDefinitions="*, *, *, *, *, *" ColumnDefinitions="*, *, *" ColumnSpacing="5" RowSpacing="5" Margin="5">
+
+            <Label Grid.ColumnSpan="3" Grid.Row="0" Grid.Column="0" Text="Jogo da Velha"/>
+
+
 
             <Button x:Name="btn10" Grid.Row="1" Grid.Column="0" Clicked="Button_Clicked" />
+
             <Button x:Name="btn11" Grid.Row="1" Grid.Column="1" Clicked="Button_Clicked" />
+
             <Button x:Name="btn12" Grid.Row="1" Grid.Column="2" Clicked="Button_Clicked" />
 
+
+
             <Button x:Name="btn20" Grid.Row="2" Grid.Column="0" Clicked="Button_Clicked" />
+
             <Button x:Name="btn21" Grid.Row="2" Grid.Column="1" Clicked="Button_Clicked" />
+
             <Button x:Name="btn22" Grid.Row="2" Grid.Column="2" Clicked="Button_Clicked" />
 
+
+
             <Button x:Name="btn30" Grid.Row="3" Grid.Column="0" Clicked="Button_Clicked" />
+
             <Button x:Name="btn31" Grid.Row="3" Grid.Column="1" Clicked="Button_Clicked" />
+
             <Button x:Name="btn32" Grid.Row="3" Grid.Column="2" Clicked="Button_Clicked" />
 
-            <Label x:Name="text_recado" Grid.ColumnSpan="3" Grid.Row="4" Grid.Column="0" Text="Vez do X" TextColor="#FFD700" />
-            <Button x:Name="button_resetar_jogo" Style="{StaticResource ResetButtonStyle}" Grid.ColumnSpan="3" Grid.Row="5" Grid.Column="0" Text="NOVO JOGO" IsVisible="False" Clicked="ResetarJogo"/>
+
+
+            <Label x:Name="text_recado" Grid.ColumnSpan="3" Grid.Row="4" Grid.Column="0" Text="Vez do X" />
+
+            <Button x:Name="button_resetar_jogo" Style="{StaticResource ResetButtonStyle}" Grid.ColumnSpan="3" Grid.Row="5" Grid.Column="0" Text="Novo jogo" IsVisible="False" Clicked="ResetarJogo"/>
+
         </Grid>
+
     </ContentPage.Content>
 </ContentPage>
